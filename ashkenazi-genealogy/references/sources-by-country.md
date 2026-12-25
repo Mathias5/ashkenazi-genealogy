@@ -44,6 +44,8 @@ point to confirm, not as current fact.
 - **Yad Vashem Central Database of Shoah Victims' Names** - Pages of Testimony
   name the submitter, usually a relative, with their address at the time of
   writing: a direct route to a surviving branch. Search also by submitter.
+- **USC Shoah Foundation** - filmed survivor testimonies, with an index of the people
+  each witness names. Search for a town and a relative, not only for the witness.
 - **Arolsen Archives** - deportation and camp records; name search is loose and
   does not filter exactly, so expect to read widely.
 - **JOWBR** (JewishGen Online Worldwide Burial Registry) and **BillionGraves**,
@@ -162,9 +164,45 @@ households with ages and villages.
   military surveys, which locate a house plot named in a deed.
 - **GenTeam** (genteam.at) - free with registration, strong on Austrian and
   Hungarian Jewish indexes.
-- German civil registration from 1874; Jewish registers before that are parish-like
-  and held locally or at Landesarchive. **Arolsen** and the **Gedenkbuch** for
-  victims.
+- **German civil registration** starts between 1874 and 1876, earlier in the west.
+  Before that, separate Jewish registers and family books exist for much of the
+  19th century. Many originals are lost and survive as copies filmed for the
+  *Reichssippenamt*: those for **Baden and Württemberg are online** at the
+  Landesarchiv Baden-Württemberg, and other states hold theirs in their own
+  archives. Start from JewishGen's **German Research Division**, which lists
+  holdings by region.
+- **Hessen** publishes scanned civil registers by town and year, listed in LAGIS and
+  opened through Arcinsys. There is no name index: go in with a town and a year.
+- **Gedenkbuch** (bundesarchiv.de/gedenkbuch) - the Federal Archives' memorial book of
+  about 180,000 Jews who had lived in Germany and were murdered. Free search by
+  name, birthplace and residence, so it also finds people **born in Eastern
+  Europe** who had moved to Germany. The larger list of Jewish residents, about
+  810,000 entries including emigrants, is closed and answered on application.
+- **Mapping the Lives** (mappingthelives.org) - places the people of the May 1939
+  minority census at their street address, linked to the memorial book. Look at who
+  else is in the building: households were already forced together.
+- **Stolpersteine** - memorial stones at a last chosen address. City sites, Berlin's
+  above all, publish biographies. Whoever researched or requested the stone is
+  often in touch with the family.
+- **Compensation and restitution files** - in the state archives and compensation
+  offices. **Archivportal-D** is building a national entry point (*Wiedergutmachung*),
+  still partial. For Berlin and Brandenburg, the asset declarations people were made
+  to sign before deportation are digitised at the state archive in Potsdam.
+- **GEDBAS** (gedbas.genealogy.net) - trees uploaded by users: `(tree)`, leads only.
+
+## Czech lands and Theresienstadt
+
+- **holocaust.cz** (Terezín Initiative Institute) - about 80,000 victims deported from
+  the Czech lands and elsewhere, with a linked database of scanned documents. It
+  does not list survivors.
+- Its **ghetto death certificates** (*Todesfallanzeige*), from the National Archives in
+  Prague, were filled in by a doctor in the barracks. More than 20,000 survive, for
+  December 1941 to September 1943, out of some 30,000 deaths. Open the scan: the
+  caption gives only the name and dates. Take the cause of death with caution.
+- A death in Theresienstadt is documented; a transport **onward** usually is the last
+  trace. Always look for a second transport before writing "died in Theresienstadt".
+- Jewish registers of Bohemia and Moravia are kept in the National Archives in Prague
+  (the *Židovské matriky*).
 
 ## France
 

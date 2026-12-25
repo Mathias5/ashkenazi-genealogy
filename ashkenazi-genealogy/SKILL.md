@@ -3,7 +3,7 @@ name: ashkenazi-genealogy
 description: "Method for Ashkenazi Jewish family history - tracing a family across changing surnames, languages and borders, and back past the start of Jewish civil registration (1808 in Congress Poland, 1835 in most of the Russian Empire) using revision lists, fiscal and communal records, JewishGen and its SIGs, JRI-Poland, Geneteka, IGRA, JOWBR, Yad Vashem and Arolsen - with the recording discipline that makes it hold up: every record image saved and indexed including negative results, no conclusion drawn from an unsourced tree, proven facts kept visibly apart from hypotheses, archive requests tracked with dated follow-ups, and endogamy handled correctly in DNA. Use when researching Jewish ancestors from Poland, Lithuania, Belarus, Ukraine, Moldova, Hungary, Romania, Galicia, Bohemia or Germany, reading vital records, revision lists or Hebrew gravestones, searching Holocaust-era sources, writing to an East European archive, or keeping a family research folder."
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Ashkenazi genealogy
@@ -94,9 +94,10 @@ graded at a glance.
 - An unsourced tree fact is a lead: say what it would open if true - which
   register, which year, which town - and test whatever is already testable from
   records you hold.
-- A Hebrew date from a story or a gravestone gets converted and checked against
-  the weekday the story implies. A yahrzeit is the Hebrew date of death and can
-  fall in the previous civil year.
+- **A Hebrew date covers two civil dates**, because the Jewish day begins at
+  sunset. Convert it with `scripts/hebrew_date.py`, which prints both, and keep
+  both until a record gives the hour. A one-day gap between a stone and a civil
+  record is normal, not a contradiction.
 - **Two sources that agree are one source until you can show they are
   independent.** Trees copy each other, indexes are derived from one another,
   and a relative's email often repeats what you told them. Record where each
@@ -178,6 +179,26 @@ and wherever the books are lost, the substitutes are:
 
 Detail and holdings: `references/before-civil-registration.md`.
 
+## Reading a Jewish vital record
+
+A record can be genuine, legible and still not say what it seems to say.
+
+- **The date of the act is not the date of the event.** An act has a date of
+  registration and, in its text, a stated date of birth, marriage or death. Take
+  the second and note the first. The gap is usually days, but births were also
+  declared years late, sometimes several children on one day, when a paper was
+  suddenly needed. Consecutive acts for siblings of different ages are a late
+  registration, not twins.
+- **A child may be registered under the mother's surname.** Many couples married
+  only before a rabbi, above all in Galicia, and the state then treated their
+  children as illegitimate. So when a family has a gap, or no children at all,
+  search the same town and years under the mother's maiden name. The word
+  "illegitimate" in such an act describes the paperwork, not the household.
+- **A civil marriage can follow the children by decades.** Its date does not bound
+  their births, and a late marriage may have added a note to their birth acts.
+
+Detail: `references/vital-records.md`.
+
 ## Holocaust-era sources: what each one proves
 
 They are indispensable and routinely over-read. Each states something different.
@@ -191,6 +212,11 @@ They are indispensable and routinely over-read. Each states something different.
   record a death, and a date of death derived from them is a legal construct - in
   France, for instance, the official date is often the convoy's departure plus five
   days, so a family date matching no convoy may still be a deportation.
+- **Death certificates issued by a camp are not reliable on the cause, and can be
+  wrong on the date.** Camp offices wrote natural illnesses over murders and
+  spread the dates of mass killings over days or weeks. Record what the paper
+  says as what the paper says, never as how someone died. Most people murdered on
+  arrival at a killing centre have no certificate at all.
 - **Survivor registration and DP camp records** place a survivor in 1945-50 with a
   stated birthplace and surviving relatives, and are often the only statement of a
   pre-war address.
@@ -287,12 +313,33 @@ but "the 1869 marriage register of town X should name her father". Then:
    birth, a village you had not heard of. A collateral line is worth digging only
    when it can prove a direct ancestor; otherwise note it as a lead and move on.
 
+### Before calling it a dead end: five different angles
+
+The same search run five times is one attempt. Write "dead end" only after five
+that differ in kind, and log each one:
+
+1. **Another name** - the mother's maiden name, the patronymic, the Hebrew name,
+   the other initial letter.
+2. **Another person** - a sibling, a second spouse, a witness, the relative named
+   on a ship manifest. Their record may name the parents yours omits.
+3. **Another record** - marriage annexes, a notarial deed, a conscription list, a
+   gravestone, a compensation file.
+4. **Another place** - the bride's town, the district seat, the next rabbinate, the
+   country they emigrated to.
+5. **Another copy or index** - the duplicate register, the unindexed images, a
+   different society's index of the same book.
+
+A site that was down or refused you counts as *not searched*. If all five fail,
+write what would reopen the question: a register, a digitisation, a cousin's test.
+
 ## Reference files
 
 - `references/names.md` - naming systems, kinnui pairs, transliteration and
   spelling tables, searching a name you cannot spell.
 - `references/before-civil-registration.md` - revision lists, censuses, fiscal and
   communal records, notarial acts, yizkor books, landsmanshaftn.
+- `references/vital-records.md` - sunset and the Hebrew calendar, late registration,
+  children under the mother's name, what camp paperwork is worth.
 - `references/sources-by-country.md` - where the records live, country by country,
   with what is indexed, what is imaged, and each portal's quirks.
 - `references/archive-requests.md` - how to write to an East European archive and
@@ -302,6 +349,11 @@ but "the 1869 marriage register of town X should name her father". Then:
 
 Templates: `assets/person-template.md`, `assets/research-log-template.md`,
 `assets/record-index-template.md`, `assets/request-tracker-template.md`.
+Hebrew dates: `scripts/hebrew_date.py 3 Kislev 5675` prints both civil dates, and the
+Julian ones for Russian registers.
+Practice folder: `examples/demo-family/` is an invented family with six planted
+mistakes. Use it when someone wants to see the method before using their own family,
+and always say that it is invented.
 Checker: `scripts/audit.py` verifies that every fact carries an evidence mark,
 every cited image exists, every record index line has a reference, and every open
 request has a follow-up date.
