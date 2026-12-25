@@ -8,11 +8,11 @@ anything that would be expensive to get wrong.
 
 ## The page break that invented a duplicate
 
-Two death records for newborns of the same family in the same year, acts 50 and
-51, one a boy and one a girl. The saved image began at act 51, because that is
-where the page the index pointed to began. The pair was written off as a clerical
-duplicate of one child, and the conclusion was passed on to a correspondent. Both
-acts were real: twins, both of whom died.
+Two death records for newborns of the same family in the same year, in two
+consecutive acts, one a boy and one a girl. The saved image began at the second
+act, because that is where the page the index pointed to began. The pair was
+written off as a clerical duplicate of one child, and the conclusion was passed on
+to a correspondent. Both acts were real: twins, both of whom died.
 
 **Lesson.** When your act is at the top of the saved page, download the previous
 view. When it is at the bottom, the next one. And never conclude a duplicate from
@@ -20,7 +20,7 @@ the index plus the images you happen to hold.
 
 ## The index that lied about the type of act
 
-A database entry read as a death record for a woman in 1856. The register, when
+A database entry read as a death record for a woman. The register, when
 it was finally opened, showed a birth: the index had the column wrong. A long
 search for the wrong woman's descendants followed from that one index entry.
 
@@ -41,17 +41,17 @@ An unsourced tree fact is a lead, not a constraint.
 ## The missing page that was in the second copy
 
 A marriage believed to be in a gap in the film: the images jumped from one month
-to the next. The act was in the same film, three hundred images later, in the
+to the next. The act was in the same film, much further on, in the
 second (orthodox) copy of the same register.
 
 **Lesson.** Browse the whole film before declaring a lacuna.
 
 ## The server error that was a cached server error
 
-Twenty register views came back as HTTP 502 for two days running, and were written
-up as "refused by the server". The responses were arriving in ten milliseconds:
-the browser was serving a cached error. A reload-forcing request produced all
-twenty at once.
+A run of register views came back as HTTP 502 for days, and was written up as
+"refused by the server". The responses were arriving far too fast to be real: the
+browser was serving a cached error. A reload-forcing request produced them all at
+once.
 
 **Lesson.** Before writing that a source refused you, retry with the cache
 bypassed, from a different session, and after an interval. "Refused" is a claim
@@ -59,11 +59,10 @@ about a source and needs the same evidence as any other.
 
 ## The announcement of something already in the folder
 
-A lineage was presented as a new discovery; it had been in the folder for two
-weeks. In the same week a letter went out saying a man's father was unknown, when
-the folder named both his parents. A third letter said a man had emigrated to a
-city where he had in fact spent two days on business, and died somewhere else
-entirely.
+A lineage was presented as a new discovery; it had been in the folder for some
+time. A letter then went out saying a man's father was unknown, when the folder
+named both his parents. Another said a man had emigrated to a city he had only
+passed through.
 
 **Lesson.** Three failures, one cause: writing from memory. Re-read the log before
 announcing anything as new; re-read the person's file before writing any sentence
@@ -110,8 +109,8 @@ forms of place names. Absence under one spelling is not absence.
 
 Months of effort to photograph an ancestor's gravestone, confirmed as present in
 the cemetery's own register at a precise plot. The plot was a collective
-concession holding fifty-two people, bought by a benefactor: no individual stone
-and no inscription had ever existed.
+concession, one grave for many people: no individual stone and no inscription had
+ever existed.
 
 **Lesson.** Before chasing an artefact, confirm the artefact is of the kind that
 exists. Ask the holder what is physically there, not only who is recorded there.

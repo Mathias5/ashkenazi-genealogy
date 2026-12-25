@@ -1,0 +1,21 @@
+Audited demo-family
+
+## Rule 1 - a cited document is not on disk  (1)
+  people/rywka-kalmanowicz.md: documents/Cemetery/Townlet/1914/stone_KALMANOWICZ_Rywka.jpg
+
+## Rule 2 - a record index line that does not state its result  (1)
+  documents/record-index.md: line 6: a negative must say what was read
+
+## Rule 2 - an image on disk cited by no file  (1)
+  documents/State_Archive/Townlet/marriages/1869/SA_50-123_marriages_1869_view28.jpg: not referenced from a person file or the record index
+
+## Rule 5 - a dated update block appended to a person file  (1)
+  people/rywka-kalmanowicz.md: line 33: ## Update of 14 June
+
+## Rule 6 - a dated fact without an evidence mark  (1)
+  people/rywka-kalmanowicz.md: line 21: 1871
+
+## Rule 7 - a follow-up now due  (1)
+  requests/request-tracker.md: line 5: State Archive, due 2026-07-10
+
+6 finding(s).
