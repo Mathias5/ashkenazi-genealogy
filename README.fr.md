@@ -18,7 +18,8 @@ frontière. Le skill est écrit en anglais, mais Claude vous répond en françai
 ## L'installer sans terminal
 
 Vous êtes sur GitHub, un site où l'on partage des fichiers. Pas besoin d'y avoir un
-compte. Il vous faut un compte [Claude](https://claude.ai).
+compte. Il vous faut un compte [Claude](https://claude.ai). Pour ChatGPT, les étapes
+sont [plus bas](#linstaller-dans-chatgpt).
 
 1. **[Téléchargez le skill](https://github.com/Mathias5/ashkenazi-genealogy/raw/main/ashkenazi-genealogy.zip)**
    (un petit fichier zip). Ne le décompressez pas. Si votre navigateur l'a fait tout
@@ -32,6 +33,16 @@ compte. Il vous faut un compte [Claude](https://claude.ai).
 L'exécution de code doit être activée dans les réglages, rubrique des capacités. En cas
 de doute, [l'aide de Claude](https://support.claude.com/en/articles/12512180-use-skills)
 donne les étapes à jour.
+
+### L'installer dans ChatGPT
+
+Téléchargez le même fichier zip, sans le décompresser. Ouvrez
+[chatgpt.com/skills](https://chatgpt.com/skills), choisissez **Add**, puis **Upload
+from your computer**, et prenez le fichier. Ouvrez une nouvelle conversation, commencez
+par « Utilise le skill ashkenazi-genealogy », puis collez le message ci-dessous.
+
+Votre abonnement ChatGPT doit permettre d'importer un skill. Si vous ne voyez pas ce
+bouton, votre offre ne le propose peut-être pas encore.
 
 ## Votre premier message
 
@@ -79,8 +90,8 @@ anglais.
 ## Votre famille reste à vous
 
 Ce dépôt ne collecte rien et ne contient aucune vraie famille : personnes, villes et
-cotes des exemples sont inventées. Ce que vous écrivez va à Claude, comme dans toute
-conversation. Le skill demande à Claude de ne jamais envoyer de lettre, payer ou
+cotes des exemples sont inventées. Ce que vous écrivez va à Claude ou à
+ChatGPT, comme dans toute conversation. Le skill demande à Claude de ne jamais envoyer de lettre, payer ou
 contacter quelqu'un sans votre accord.
 
 Une source à corriger, une erreur à éviter aux autres ? [Écrivez-la
