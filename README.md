@@ -23,6 +23,7 @@ Eastern and Central Europe**, whose names changed at every border.
 
 You are on GitHub, a site where people share files. You do not need an account here.
 You need a [Claude](https://claude.ai) account, in the browser or the desktop app.
+Using ChatGPT? The steps are [just below](#install-it-in-chatgpt).
 
 1. **[Download the skill](https://github.com/Mathias5/ashkenazi-genealogy/raw/main/ashkenazi-genealogy.zip)**
    (one small zip file). Do not unzip it. Some browsers unzip by themselves: if you
@@ -57,6 +58,16 @@ cp -r ashkenazi-genealogy/ashkenazi-genealogy ~/.claude/skills/
 ```
 
 </details>
+
+### Install it in ChatGPT
+
+Download the same zip file and leave it zipped. Open
+[chatgpt.com/skills](https://chatgpt.com/skills), choose **Add**, then **Upload from
+your computer**, and pick the file. Then start a new chat, begin with "Use the
+ashkenazi-genealogy skill", and paste the message below.
+
+Your ChatGPT plan has to let you upload skills. If you do not see that button, your plan
+may not offer it yet.
 
 ## Your first message
 
@@ -171,8 +182,8 @@ tree · `(family)` what a relative said · `(pub)` a printed source
 ## Your family stays yours
 
 This repository collects nothing and contains no real family: every person, town and
-reference in its examples is invented. What you type goes to Claude like any other
-chat. The skill asks Claude never to send a letter, pay, or contact anyone without
+reference in its examples is invented. What you type goes to Claude or ChatGPT like any
+other chat. The skill asks Claude never to send a letter, pay, or contact anyone without
 your agreement, and to keep living people out of anything published.
 
 ## What is inside
